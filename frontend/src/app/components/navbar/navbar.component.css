@@ -1,0 +1,69 @@
+:host {
+  --nav-primary: #E15B43;
+  --nav-ink: #2A211C;
+  --nav-muted: #8C7F74;
+  --nav-border: #E8DDD0;
+}
+
+.hadeya-navbar {
+  border-bottom-color: var(--nav-border) !important;
+}
+
+.text-brand { color: var(--nav-primary); }
+.text-ink { color: var(--nav-ink) !important; }
+.text-muted-custom { color: var(--nav-muted); }
+
+.nav-link.active {
+  color: var(--nav-primary) !important;
+  font-weight: 500;
+}
+
+.hadeya-search {
+  max-width: 220px;
+}
+.hadeya-search .input-group-text,
+.hadeya-search .form-control {
+  border-color: var(--nav-border);
+}
+.hadeya-search .form-control:focus {
+  box-shadow: none;
+  border-color: var(--nav-primary);
+}
+
+.hadeya-cart-icon {
+  width: 22px;
+  height: 22px;
+  color: var(--nav-ink);
+  text-decoration: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.hadeya-cart-icon i {
+  font-size: 23px;
+  line-height: 1;
+}
+
+.hadeya-cart-icon.active {
+  color: var(--nav-primary) !important;
+}
+
+.hadeya-profile-icon {
+  color: var(--nav-ink);
+  text-decoration: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.hadeya-profile-icon i {
+  font-size: 23px;
+  line-height: 1;
+}
+
+.hadeya-profile-icon.active {
+  color: var(--nav-primary) !important;
+}
+
+@media (min-width: 992px) {
+  .hadeya-search { max-width: 200px; }
+}
